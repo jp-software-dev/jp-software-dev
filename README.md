@@ -41,8 +41,8 @@ My expertise spans from full-stack web engineering and secure APIs to threat mon
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=kali" />
         </a>
-        <a href="https://go-skill-icons.vercel.app">
-          <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark" />
+        <a href="https://www.wireshark.org">
+          <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" height="48" alt="Wireshark" />
         </a>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=linux,bash,powershell,postgres,mysql" />
