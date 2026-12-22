@@ -42,7 +42,7 @@ My expertise spans from full-stack web engineering and secure APIs to threat mon
           <img src="https://skillicons.dev/icons?i=kali" />
         </a>
         <a href="https://www.wireshark.org">
-          <img src="https://cdn.simpleicons.org/wireshark/1679A7" width="48" height="48" alt="Wireshark" />
+          <img src="assets/wireshark.png" width="48" height="48" alt="Wireshark" />
         </a>
         <a href="https://skillicons.dev">
           <img src="https://skillicons.dev/icons?i=linux,bash,powershell,postgres,mysql" />
