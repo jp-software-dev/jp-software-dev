@@ -1,60 +1,60 @@
 <p align="center">
   <a href="#">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=35&center=true&vCenter=true&width=800&height=100&lines=Full+Stack+Software+Developer;SOC+Analyst+%26+Blue+Team" />
+    <img src="https://readme-typing-svg.demolab.com?font=Times+New+Roman&color=cyan&size=35&center=true&vCenter=true&width=800&height=100&lines=Desarrollador+de+Software+Full+Stack;Analista+SOC+y+Blue+Team" alt="Desarrollador de Software Full Stack · Analista SOC y Blue Team" />
   </a>
 </p>
 
-<h1 align="center">"Building scalable web architectures, auditing defensible systems, and securing digital ecosystems."</h1>
+<h1 align="center">"Construyo arquitecturas web escalables, audito sistemas defendibles y protejo ecosistemas digitales."</h1>
 
 ---
 
-### 🛠️ My Core Competencies & Tech Stack
+### 🛠️ Mis competencias y tecnologías
 
-My expertise spans from full-stack web engineering and secure APIs to threat monitoring, network security, and defensive operations.
+Mi experiencia abarca desde la ingeniería web full stack y las APIs seguras hasta el monitoreo de amenazas, la seguridad de redes y las operaciones defensivas.
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h3>🎨 Frontend & Web Architecture</h3>
-      <p><em>Designing responsive, high-performance web applications and interactive UI/UX interfaces.</em></p>
+      <h3>🎨 Frontend y arquitectura web</h3>
+      <p><em>Diseño de aplicaciones web responsivas y de alto rendimiento, con interfaces UI/UX interactivas.</em></p>
       <p align="left">
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,nextjs,tailwind,bootstrap" />
+          <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular,react,nextjs,tailwind,bootstrap" alt="HTML, CSS, JavaScript, TypeScript, Angular, React, Next.js, Tailwind y Bootstrap" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Backend & API Engineering</h3>
-      <p><em>Architecting robust multi-tenant platforms, scalable RESTful APIs, and secure business logic.</em></p>
+      <h3>⚙️ Backend y APIs</h3>
+      <p><em>Arquitectura de plataformas multiinquilino robustas, APIs RESTful escalables y lógica de negocio segura.</em></p>
       <p align="left">
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,java,python,flask,supabase" />
+          <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,php,laravel,java,python,flask,supabase" alt="Node.js, NestJS, Express, PHP, Laravel, Java, Python, Flask y Supabase" />
         </a>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛡️ Cybersecurity & Defensive Operations</h3>
-      <p><em>SOC operations, network traffic analysis, vulnerability assessment, Active Directory security, and threat auditing.</em></p>
+      <h3>🛡️ Ciberseguridad y operaciones defensivas</h3>
+      <p><em>Operaciones SOC, análisis de tráfico de red, evaluación de vulnerabilidades, seguridad de Active Directory y auditoría de amenazas.</em></p>
       <p align="left">
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=kali" />
+          <img src="https://skillicons.dev/icons?i=kali" alt="Kali Linux" />
         </a>
         <a href="https://www.wireshark.org">
           <img src="assets/wireshark.png" width="48" height="48" alt="Wireshark" />
         </a>
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=linux,bash,powershell,postgres,mysql" />
+          <img src="https://skillicons.dev/icons?i=linux,bash,powershell,postgres,mysql" alt="Linux, Bash, PowerShell, PostgreSQL y MySQL" />
         </a>
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🚀 DevOps, Containers & Infrastructure</h3>
-      <p><em>Containerization, version control, environment management, and production deployment workflows.</em></p>
+      <h3>🚀 DevOps, contenedores e infraestructura</h3>
+      <p><em>Contenerización, control de versiones, gestión de entornos y flujos de despliegue a producción.</em></p>
       <p align="left">
         <a href="https://skillicons.dev">
-          <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,vercel" />
+          <img src="https://skillicons.dev/icons?i=docker,git,github,vscode,vercel" alt="Docker, Git, GitHub, VS Code y Vercel" />
         </a>
       </p>
     </td>
@@ -63,7 +63,16 @@ My expertise spans from full-stack web engineering and secure APIs to threat mon
 
 ---
 
-### 📚 Practice & Learning
+### 🚀 Proyectos destacados
 
-- [fullstack-practice](https://github.com/jp-software-dev/fullstack-practice): a full-stack playground for exercises, API building and frontend/backend architecture.
-- [python-practice](https://github.com/jp-software-dev/python-practice): a Python hub to master programming logic and fundamentals.
+- [omnara-ecommerce](https://github.com/jp-software-dev/omnara-ecommerce): tienda en línea con Next.js y Supabase, con roles protegidos por RLS, pagos de prueba con Stripe, interfaz bilingüe y multimoneda.
+- [booking-system](https://github.com/jp-software-dev/booking-system): MediAgenda, sistema de citas médicas en PHP puro con programación orientada a objetos.
+- [neural-sign-lsm](https://github.com/jp-software-dev/neural-sign-lsm): visión por computadora y aprendizaje profundo que traduce la Lengua de Señas Mexicana a texto y voz en tiempo real.
+- [hand-sentinel](https://github.com/jp-software-dev/hand-sentinel): motor de visión por computadora que sigue las manos en tiempo real y activa acciones con gestos.
+
+---
+
+### 📚 Práctica y aprendizaje
+
+- [fullstack-practice](https://github.com/jp-software-dev/fullstack-practice): un espacio de práctica full stack para ejercicios, construcción de APIs y arquitectura de frontend y backend.
+- [python-practice](https://github.com/jp-software-dev/python-practice): un centro de práctica de Python para dominar la lógica y los fundamentos de programación.
